@@ -62,4 +62,4 @@
 ```markdown
  - นั่นมันฟองดู! ที่เอาไว้ล้างจาน
 ```
-- สร้าง Pull Request
+- สร้าง Pull Requesta
